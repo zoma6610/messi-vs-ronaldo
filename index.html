@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messi vs Ronaldo | Version 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cairo:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="dark">
+  <div class="bg-orb orb-messi" aria-hidden="true"></div>
+  <div class="bg-orb orb-ronaldo" aria-hidden="true"></div>
+
+  <nav class="navbar glass reveal-1" aria-label="Main navigation">
+    <a class="brand" href="#top">M v R</a>
+    <div class="nav-links">
+      <a href="#overview" data-i18n="nav.overview">Overview</a>
+      <a href="#differences" data-i18n="nav.differences">Differences</a>
+      <a href="#proscons" data-i18n="nav.proscons">Pros & Cons</a>
+    </div>
+    <div class="nav-controls">
+      <button id="themeToggle" type="button" class="chip" data-i18n="btn.themeDark">Dark Mode</button>
+      <button id="langToggle" type="button" class="chip" data-i18n="btn.langArabic">Arabic</button>
+    </div>
+  </nav>
+
+  <header id="top" class="hero glass reveal-2">
+    <p class="kicker" data-i18n="hero.kicker">Football Rivalry Archive</p>
+    <h1 data-i18n="hero.title">Messi vs Ronaldo</h1>
+    <p class="subtitle" data-i18n="hero.subtitle">
+      Two icons, two different paths to greatness. This comparison highlights how each player impacts matches, where each one shines most, and the trade-offs in their styles.
+    </p>
+  </header>
+
+  <main class="container">
+    <section id="overview" class="summary-grid">
+      <article class="player-card glass reveal-3 messi-card">
+        <h2 data-i18n="messi.title">Lionel Messi</h2>
+        <p class="tag" data-i18n="messi.tag">The Playmaking Genius</p>
+        <ul>
+          <li data-i18n="messi.p1">Turns crowded spaces into scoring chances.</li>
+          <li data-i18n="messi.p2">Connects midfield and attack with elite vision.</li>
+          <li data-i18n="messi.p3">Excels at tempo control and combination play.</li>
+        </ul>
+      </article>
+
+      <article class="player-card glass reveal-4 ronaldo-card">
+        <h2 data-i18n="ronaldo.title">Cristiano Ronaldo</h2>
+        <p class="tag" data-i18n="ronaldo.tag">The Relentless Finisher</p>
+        <ul>
+          <li data-i18n="ronaldo.p1">Converts chances with ruthless consistency.</li>
+          <li data-i18n="ronaldo.p2">Dominates in the air and inside the penalty area.</li>
+          <li data-i18n="ronaldo.p3">Brings intensity, drive, and big-game mindset.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="differences" class="comparison glass reveal-5" aria-label="Differences table">
+      <h2 data-i18n="table.title">Where They Differ Most</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="table.head1">Comparison Area</th>
+              <th data-i18n="table.head2">Messi</th>
+              <th data-i18n="table.head3">Ronaldo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-i18n="table.r1c1">Ball Mastery</td>
+              <td data-i18n="table.r1c2">Exceptional dribbling in tight lanes</td>
+              <td data-i18n="table.r1c3">Efficient touches focused on end product</td>
+            </tr>
+            <tr>
+              <td data-i18n="table.r2c1">Chance Creation</td>
+              <td data-i18n="table.r2c2">Elite passer and creative engine</td>
+              <td data-i18n="table.r2c3">More direct, often final receiver</td>
+            </tr>
+            <tr>
+              <td data-i18n="table.r3c1">Scoring Profile</td>
+              <td data-i18n="table.r3c2">Build-up plus finishing blend</td>
+              <td data-i18n="table.r3c3">Penalty-box finishing specialist</td>
+            </tr>
+            <tr>
+              <td data-i18n="table.r4c1">Physical Edge</td>
+              <td data-i18n="table.r4c2">Agility and balance under pressure</td>
+              <td data-i18n="table.r4c3">Acceleration, leap, and strength</td>
+            </tr>
+            <tr>
+              <td data-i18n="table.r5c1">Leadership Presence</td>
+              <td data-i18n="table.r5c2">Quiet influence through actions</td>
+              <td data-i18n="table.r5c3">Vocal and emotionally charged</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="proscons" class="pros-cons-grid">
+      <article class="glass reveal-6">
+        <h3 data-i18n="messi.prosTitle">Messi Pros</h3>
+        <ul class="list pros">
+          <li data-i18n="messi.pro1">Creative output from almost any attacking zone.</li>
+          <li data-i18n="messi.pro2">High control in chaotic or compressed defenses.</li>
+          <li data-i18n="messi.pro3">Can dictate pace without losing attacking threat.</li>
+          <li data-i18n="messi.pro4">Top-tier decision quality in final-third moments.</li>
+        </ul>
+
+        <h3 data-i18n="messi.consTitle">Messi Cons</h3>
+        <ul class="list cons">
+          <li data-i18n="messi.con1">Less dominant aerially in direct crossing systems.</li>
+          <li data-i18n="messi.con2">Best impact often depends on nearby technical support.</li>
+          <li data-i18n="messi.con3">Not built around constant physical duels.</li>
+        </ul>
+      </article>
+
+      <article class="glass reveal-6">
+        <h3 data-i18n="ronaldo.prosTitle">Ronaldo Pros</h3>
+        <ul class="list pros">
+          <li data-i18n="ronaldo.pro1">Highly reliable at turning half chances into goals.</li>
+          <li data-i18n="ronaldo.pro2">Major threat on crosses, set pieces, and rebounds.</li>
+          <li data-i18n="ronaldo.pro3">Strong mentality in high-pressure knockout matches.</li>
+          <li data-i18n="ronaldo.pro4">Proven ability to score across tactical systems.</li>
+        </ul>
+
+        <h3 data-i18n="ronaldo.consTitle">Ronaldo Cons</h3>
+        <ul class="list cons">
+          <li data-i18n="ronaldo.con1">Lower playmaking volume in deep build-up phases.</li>
+          <li data-i18n="ronaldo.con2">Team structure often needs to maximize his service.</li>
+          <li data-i18n="ronaldo.con3">Less natural at carrying long creative sequences.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="glass reveal-6">
+    <p data-i18n="footer.note">Different styles, same historic impact. The debate remains timeless.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
